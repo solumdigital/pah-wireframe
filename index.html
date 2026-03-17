@@ -669,6 +669,7 @@ h1, h2, h3, h4 { font-family: 'DM Serif Display', serif; font-weight: 400; }
   display: flex;
   flex-direction: column;
   gap: 8px;
+  margin-bottom: 40px;
 }
 
 .feature-list li {
@@ -783,6 +784,14 @@ textarea.form-input { height: 120px; resize: vertical; }
   color: var(--white);
   padding: 40px 24px;
   position: relative;
+}
+
+.lp-hero p {
+  margin-bottom: 40px;
+}
+
+.lp-hero .hero-cta {
+  margin-top: 8px;
 }
 
 .lp-hero.parapente {
@@ -1024,12 +1033,12 @@ html { scroll-behavior: smooth; }
   <div class="nav-links" id="navLinks">
     <a onclick="goTo('home')" class="active" data-page="home">Home</a>
     <a onclick="goTo('rooms')" data-page="rooms">Habitaciones</a>
-    <a onclick="goTo('experiences')" data-page="experiences">Experiencias</a>
+    <a onclick="goTo('experiences')" data-page="experiences">Tour's y Aventuras</a>
     <a onclick="goTo('restaurant')" data-page="restaurant">Restaurante</a>
     <a onclick="goTo('about')" data-page="about">Nosotros</a>
     <a onclick="goTo('contact')" data-page="contact">Contacto</a>
     <a onclick="goTo('lp-parapente')" data-page="lp-parapente" style="font-size:11px;opacity:0.6;">LP1</a>
-    <a onclick="goTo('lp-oferta')" data-page="lp-oferta" style="font-size:11px;opacity:0.6;">LP2</a>
+    <a onclick="goTo('lp-oferta')" data-page="lp-oferta" style="font-size:11px;opacity:0.6;">LP2 Rest.</a>
     <a class="nav-cta" onclick="goTo('rooms')">Reservar</a>
   </div>
 </nav>
@@ -1049,7 +1058,7 @@ html { scroll-behavior: smooth; }
     <p>Hostel eco-turístico a 951 pies de altura con vista simultánea al mar y la montaña. Buritaca, Colombia.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" onclick="goTo('rooms')">Reservar Ahora →</a>
-      <a class="btn btn-outline" onclick="goTo('experiences')">Explorar Experiencias</a>
+      <a class="btn btn-outline" onclick="goTo('experiences')">Explorar Tour's y Aventuras</a>
     </div>
   </div>
 
@@ -1181,8 +1190,8 @@ html { scroll-behavior: smooth; }
 
   <!-- EXPERIENCIAS PREVIEW -->
   <div class="section">
-    <div class="section-label">Experiencias</div>
-    <h2>Aventura, cultura y naturaleza</h2>
+    <div class="section-label">Tour's y Aventuras</div>
+    <h2>Experiencia Puerto Alto</h2>
     <p class="subtitle">Desde vuelos en parapente hasta tours de café con vecinos locales.</p>
 
     <div class="feature-row">
@@ -1198,7 +1207,7 @@ html { scroll-behavior: smooth; }
           <li>Fotos y video incluidos</li>
           <li>Despegue exclusivo desde Puerto Alto</li>
         </ul>
-        <a class="btn btn-dark" onclick="goTo('experiences')">Explorar Experiencias →</a>
+        <a class="btn btn-dark" onclick="goTo('experiences')">Explorar Tour's y Aventuras →</a>
       </div>
     </div>
   </div>
@@ -1634,7 +1643,7 @@ html { scroll-behavior: smooth; }
 <div class="page" id="page-experiences">
   <div class="page-hero experiences">
     <div class="hero-label">📷 Foto Parapente / Actividades</div>
-    <h1>Tours y Aventuras</h1>
+    <h1>Tour's y Aventuras</h1>
     <p>Parapente, tours de café, yoga con vista al mar, y mucho más.</p>
   </div>
 
@@ -2074,52 +2083,151 @@ html { scroll-behavior: smooth; }
 </div>
 
 <!-- ══════════════════════════════════════════ -->
-<!-- LP2: OFERTA ESPECIAL -->
+<!-- LP2: RESTAURANTE MIRADOR -->
 <!-- ══════════════════════════════════════════ -->
 <div class="page" id="page-lp-oferta">
-  <div class="urgency-banner">
-    🔥 OFERTA POR TIEMPO LIMITADO — Válida hasta [fecha] — Solo quedan [X] cupos
-  </div>
-  <div class="lp-hero oferta">
-    <div class="hero-label">LANDING PAGE · OFERTA ESPECIAL</div>
-    <h1 style="font-size:clamp(28px,5vw,52px);">Escapada Caribe<br><span style="color:var(--deep-jungle);">3 noches desde $XX USD</span></h1>
-    <p>Alojamiento + desayuno farm-to-table + vuelo en parapente + tour de café. Todo incluido.</p>
+  <div class="lp-hero oferta" style="background: linear-gradient(135deg, var(--deep-jungle) 0%, #264653 50%, var(--caribbean) 100%);">
+    <div class="hero-label">LANDING PAGE · RESTAURANTE MIRADOR</div>
+    <div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;justify-content:center;">
+      <span class="info-chip">🌱 95% Farm-to-Table</span>
+      <span class="info-chip">🍹 Cócteles Artesanales</span>
+      <span class="info-chip">🌅 Vista Panorámica</span>
+    </div>
+    <h1 style="font-size:clamp(28px,5vw,56px);">Cena con la mejor vista<br>del Caribe colombiano</h1>
+    <p>Gastronomía farm-to-table a 951 pies de altura. Ingredientes cultivados en nuestra finca, cócteles artesanales y atardeceres inolvidables sobre el mar.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" style="font-size:18px;padding:16px 36px;">Aprovechar Oferta →</a>
+      <a class="btn btn-primary" style="font-size:18px;padding:16px 36px;">Reservar Mesa →</a>
+      <a class="btn btn-outline">Ver Menú ↓</a>
     </div>
   </div>
 
   <div class="section">
-    <div class="grid-2" style="gap:48px;">
-      <div>
-        <div class="section-label">Incluye</div>
-        <h2 style="font-size:28px;">Paquete Completo</h2>
-        <ul class="feature-list" style="margin-top:24px;gap:12px;">
-          <li>3 noches en habitación seleccionada</li>
-          <li>Desayuno farm-to-table cada mañana</li>
-          <li>Vuelo en parapente (15-25 min) con foto y video</li>
-          <li>Tour del café con productores locales</li>
-          <li>Acceso a piscina mirador</li>
-          <li>Cóctel de bienvenida en el bar mirador</li>
-          <li>WiFi incluido</li>
-        </ul>
-        <div style="margin-top:32px;padding:24px;background:var(--sand);border-radius:var(--radius-lg);">
-          <div style="font-size:14px;color:var(--gray-400);text-decoration:line-through;">Precio regular: $XXX USD</div>
-          <div style="font-size:36px;font-weight:700;color:var(--deep-jungle);font-family:'DM Serif Display',serif;">$XX USD <span style="font-size:16px;font-weight:400;color:var(--gray-400);">/ persona</span></div>
-          <div style="font-size:13px;color:var(--sunset);font-weight:600;margin-top:4px;">Ahorras XX% — Solo por tiempo limitado</div>
-        </div>
-        <a class="btn btn-primary" style="margin-top:24px;width:100%;justify-content:center;font-size:16px;">Reservar Paquete →</a>
+    <!-- Propuesta de valor -->
+    <div class="grid-3" style="margin-bottom:56px;">
+      <div style="text-align:center;">
+        <div style="font-size:48px;margin-bottom:12px;">🌿</div>
+        <h4 style="color:var(--deep-jungle);">Del Huerto a Tu Mesa</h4>
+        <p style="font-size:13px;color:var(--gray-500);">95% de frutas y vegetales cultivados en nuestra propia finca orgánica, recolectados cada mañana.</p>
       </div>
-      <div>
-        <div class="wf-placeholder" style="height:500px;border-radius:var(--radius-lg);">
-          <span>📷 Collage visual de la experiencia<br>Vista + Parapente + Comida + Pool</span><div class="cross"></div>
+      <div style="text-align:center;">
+        <div style="font-size:48px;margin-bottom:12px;">🍹</div>
+        <h4 style="color:var(--deep-jungle);">Cócteles de Autor</h4>
+        <p style="font-size:13px;color:var(--gray-500);">Creaciones artesanales con frutas tropicales de la región. Maracuyá, lulo, guanábana directo de la sierra.</p>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:48px;margin-bottom:12px;">🌅</div>
+        <h4 style="color:var(--deep-jungle);">Mirador Panorámico</h4>
+        <p style="font-size:13px;color:var(--gray-500);">Cena con vista simultánea a la Sierra Nevada y el Mar Caribe. Los mejores atardeceres de la costa.</p>
+      </div>
+    </div>
+
+    <!-- Feature: Ambiente -->
+    <div class="feature-row">
+      <div class="wf-placeholder" style="height:400px;border-radius:var(--radius-lg);">
+        <span>📷 Foto principal del Mirador<br>Atardecer + mesa servida + vista al mar<br>Gran formato — hero visual</span><div class="cross"></div>
+      </div>
+      <div class="feature-content">
+        <div class="section-label">El Mirador</div>
+        <h3>Un restaurante entre las nubes</h3>
+        <p>Ubicado a 951 pies de altura, nuestro restaurante mirador ofrece una experiencia gastronómica donde el paisaje es parte del menú. Cocina abierta, mesas con vista panorámica y la brisa del Caribe acompañando cada plato.</p>
+        <ul class="feature-list">
+          <li>Vista panorámica 180° al mar y la sierra</li>
+          <li>Ambiente abierto rodeado de naturaleza</li>
+          <li>Bar con cócteles artesanales tropicales</li>
+          <li>Música en vivo y DJs selectos</li>
+          <li>Abierto para desayuno, almuerzo y cena</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Menú Destacado -->
+    <div style="margin-top:56px;">
+      <div class="section-label">Nuestra Carta</div>
+      <h2>Menú Destacado</h2>
+      <p class="subtitle">Selección de nuestros platos favoritos. El menú completo varía según la cosecha del día.</p>
+
+      <div class="grid-2" style="gap:48px;margin-top:32px;">
+        <div>
+          <div class="menu-category">
+            <h3>Desayunos</h3>
+            <div class="menu-item"><div><div class="menu-item-name">Bowl Tropical</div><div class="menu-item-desc">Frutas de la finca, granola casera, miel</div></div><div class="menu-item-price">$18.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Huevos Rancheros</div><div class="menu-item-desc">Con tortillas de maíz y guacamole</div></div><div class="menu-item-price">$22.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Pancakes de Banano</div><div class="menu-item-desc">Con miel de caña y frutas frescas</div></div><div class="menu-item-price">$20.000</div></div>
+          </div>
+          <div class="menu-category">
+            <h3>Platos Fuertes</h3>
+            <div class="menu-item"><div><div class="menu-item-name">Bowl Caribe</div><div class="menu-item-desc">Arroz de coco, pescado, plátano</div></div><div class="menu-item-price">$28.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Pasta del Huerto</div><div class="menu-item-desc">Vegetales frescos de la finca, pesto casero</div></div><div class="menu-item-price">$25.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Hamburguesa Puerto Alto</div><div class="menu-item-desc">Carne artesanal, vegetales orgánicos</div></div><div class="menu-item-price">$26.000</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="menu-category">
+            <h3>Cócteles del Mirador</h3>
+            <div class="menu-item"><div><div class="menu-item-name">Atardecer Caribe</div><div class="menu-item-desc">Ron, maracuyá, jengibre, lima</div></div><div class="menu-item-price">$22.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Sierra Nevada</div><div class="menu-item-desc">Aguardiente, guanábana, hierbabuena</div></div><div class="menu-item-price">$20.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Jungle Fizz</div><div class="menu-item-desc">Gin, lulo, albahaca, tónica</div></div><div class="menu-item-price">$22.000</div></div>
+          </div>
+          <div class="menu-category">
+            <h3>Bebidas</h3>
+            <div class="menu-item"><div><div class="menu-item-name">Café de la Sierra</div><div class="menu-item-desc">Origen único, tostado artesanal</div></div><div class="menu-item-price">$6.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Jugo Natural del Día</div><div class="menu-item-desc">Fruta de la finca, cosecha del día</div></div><div class="menu-item-price">$8.000</div></div>
+            <div class="menu-item"><div><div class="menu-item-name">Smoothie Tropical</div><div class="menu-item-desc">Mix de frutas, leche de coco</div></div><div class="menu-item-price">$12.000</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Galería -->
+    <div style="margin-top:56px;">
+      <div class="section-label">Galería</div>
+      <h2>La experiencia visual</h2>
+      <div class="gallery-grid" style="margin-top:24px;">
+        <div class="wf-placeholder span-2" style="border-radius:var(--radius);">📷 Mirador panorámico al atardecer<div class="cross"></div></div>
+        <div class="wf-placeholder" style="border-radius:var(--radius);">📷 Platos del día<div class="cross"></div></div>
+        <div class="wf-placeholder" style="border-radius:var(--radius);">📷 Cócteles artesanales<div class="cross"></div></div>
+        <div class="wf-placeholder" style="border-radius:var(--radius);">📷 Huerto orgánico<div class="cross"></div></div>
+        <div class="wf-placeholder" style="border-radius:var(--radius);">📷 Cocina abierta<div class="cross"></div></div>
+      </div>
+    </div>
+
+    <!-- Testimonios -->
+    <div style="margin-top:56px;">
+      <div class="section-label">Testimonios</div>
+      <h2>Lo que dicen nuestros comensales</h2>
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-text">"La comida farm-to-table es excepcional. Los cócteles en el mirador al atardecer son mágicos. Una experiencia gastronómica única."</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"></div>
+            <div><div class="testimonial-name">María L.</div><div class="testimonial-origin">Bogotá, Colombia — Google</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-text">"La hamburguesa era enorme y deliciosa. Todo lo que comimos del restaurante fue increíble. La vista no tiene comparación."</div>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar"></div>
+            <div><div class="testimonial-name">Tom R.</div><div class="testimonial-origin">London, UK — Booking.com</div></div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- CTA Final -->
+  <div class="divider-section" style="background:var(--deep-jungle);color:var(--white);">
+    <h2 style="color:var(--white);">Reserva tu mesa en el mirador</h2>
+    <p style="color:rgba(255,255,255,0.7);">Escríbenos por WhatsApp para reservar o consultar el menú del día. Cupos limitados para cena con atardecer.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a class="btn btn-primary" style="font-size:16px;padding:14px 32px;">Reservar por WhatsApp 📱</a>
+      <a class="btn btn-outline" onclick="goTo('contact')">Más Información</a>
+    </div>
+  </div>
+
   <div class="wf-annotation" style="max-width:800px;margin:24px auto;">
-    LP2 — Landing Page de oferta especial / temporada. Diseño enfocado en urgencia y conversión. Sin nav principal. Incluye formulario de captación de leads para email marketing. Urgency banner con countdown timer.
+    LP2 — Landing Page de marketing para Restaurante Mirador. Diseñada para atraer visitantes locales y turistas al restaurante con enfoque en la experiencia gastronómica farm-to-table y la vista panorámica. Incluye menú, galería, testimonios y CTA de reserva por WhatsApp. Puede usarse en campañas de Meta/Google Ads segmentadas a foodies y viajeros en la zona Tayrona-Buritaca-Palomino.
   </div>
 </div>
 
@@ -2137,13 +2245,13 @@ html { scroll-behavior: smooth; }
       <h4>Navegación</h4>
       <a onclick="goTo('home')" style="display:block;cursor:pointer;">Home</a>
       <a onclick="goTo('rooms')" style="display:block;cursor:pointer;">Habitaciones</a>
-      <a onclick="goTo('experiences')" style="display:block;cursor:pointer;">Experiencias</a>
+      <a onclick="goTo('experiences')" style="display:block;cursor:pointer;">Tour's y Aventuras</a>
       <a onclick="goTo('restaurant')" style="display:block;cursor:pointer;">Restaurante</a>
       <a onclick="goTo('about')" style="display:block;cursor:pointer;">Nosotros</a>
       <a onclick="goTo('contact')" style="display:block;cursor:pointer;">Contacto</a>
     </div>
     <div>
-      <h4>Experiencias</h4>
+      <h4>Tour's y Aventuras</h4>
       <a style="display:block;">Parapente</a>
       <a style="display:block;">Tour del Café</a>
       <a style="display:block;">Yoga & Bienestar</a>
