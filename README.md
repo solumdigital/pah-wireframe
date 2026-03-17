@@ -15,7 +15,7 @@ Wireframe navegable del sitio web de Puerto Alto Hostel para revisión del clien
 - **Nosotros** — Historia, ubicación, valores
 - **Contacto** — Formulario, WhatsApp, mapa, instrucciones de llegada
 - **LP1** — Landing Page Parapente Caribe
-- **LP2** — Landing Page Oferta Especial / Temporada
+- **LP2** — Landing Page Restaurante Mirador
 
 ## Ver online
 
