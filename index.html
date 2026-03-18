@@ -8,14 +8,14 @@
 <link rel="stylesheet" href="https://use.typekit.net/yyl5uaw.css">
 <style>
 :root {
-  --deep-jungle: #1B4332;
-  --forest: #2D6A4F;
-  --tropical: #40916C;
-  --caribbean: #1E6091;
-  --sunset: #F4A261;
-  --sand: #FAF3E0;
+  --deep-jungle: #0C2D48;
+  --forest: #144A6E;
+  --tropical: #4A7C9B;
+  --caribbean: #5BA4E6;
+  --sunset: #E8599A;
+  --sand: #F4F7FA;
   --white: #FFFFFF;
-  --dark: #1a1a1a;
+  --dark: #0A1E2E;
   --gray-100: #f5f5f5;
   --gray-200: #e8e8e8;
   --gray-300: #d4d4d4;
@@ -48,7 +48,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
   bottom: 12px;
   left: 12px;
   background: var(--sunset);
-  color: var(--dark);
+  color: var(--white);
   padding: 6px 14px;
   border-radius: 20px;
   font-size: 11px;
@@ -56,7 +56,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
   letter-spacing: 1.5px;
   text-transform: uppercase;
   z-index: 10000;
-  box-shadow: 0 2px 12px rgba(244,162,97,0.4);
+  box-shadow: 0 2px 12px rgba(232,89,154,0.4);
 }
 
 /* ─── NAV ─── */
@@ -128,15 +128,15 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 
 .nav-cta {
   background: var(--sunset) !important;
-  color: var(--dark) !important;
+  color: var(--white) !important;
   font-weight: 600 !important;
   padding: 8px 18px !important;
   border-radius: 20px !important;
 }
 
 .nav-cta:hover {
-  background: #e8944f !important;
-  color: var(--dark) !important;
+  background: #D04485 !important;
+  color: var(--white) !important;
 }
 
 .hamburger {
@@ -243,7 +243,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 .hero {
   height: 85vh;
   min-height: 500px;
-  background: linear-gradient(135deg, var(--deep-jungle) 0%, var(--forest) 40%, var(--caribbean) 100%);
+  background: linear-gradient(135deg, var(--deep-jungle) 0%, var(--forest) 40%, var(--tropical) 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -319,10 +319,10 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 
 .btn-primary {
   background: var(--sunset);
-  color: var(--dark);
+  color: var(--white);
 }
 
-.btn-primary:hover { background: #e8944f; }
+.btn-primary:hover { background: #D04485; }
 
 .btn-outline {
   background: transparent;
@@ -438,7 +438,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 .card-price {
   font-size: 18px;
   font-weight: 700;
-  color: var(--sunset);
+  color: var(--caribbean);
 }
 
 .card-price span {
@@ -456,7 +456,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 }
 
 .testimonial-stars {
-  color: var(--sunset);
+  color: var(--caribbean);
   font-size: 16px;
   margin-bottom: 16px;
   letter-spacing: 2px;
@@ -513,7 +513,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 .stats-bar .stat-value {
   font-family: 'cubano', 'DM Serif Display', serif;
   font-size: 36px;
-  color: var(--sunset);
+  color: var(--caribbean);
 }
 
 .stats-bar .stat-label {
@@ -549,7 +549,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
 .footer h4 {
   font-size: 16px;
   margin-bottom: 16px;
-  color: var(--sunset);
+  color: var(--caribbean);
 }
 
 .footer p, .footer a {
@@ -559,7 +559,7 @@ h1, h2, h3, h4 { font-family: 'cubano', 'DM Serif Display', serif; font-weight: 
   text-decoration: none;
 }
 
-.footer a:hover { color: var(--sunset); }
+.footer a:hover { color: var(--caribbean); }
 
 .footer-bottom {
   max-width: 1200px;
@@ -768,7 +768,7 @@ textarea.form-input { height: 120px; resize: vertical; }
 
 .menu-item-price {
   font-weight: 600;
-  color: var(--sunset);
+  color: var(--caribbean);
   white-space: nowrap;
   margin-left: 16px;
 }
@@ -800,12 +800,12 @@ textarea.form-input { height: 120px; resize: vertical; }
 }
 
 .lp-hero.oferta {
-  background: linear-gradient(135deg, var(--sunset) 0%, #e76f51 60%, var(--deep-jungle) 100%);
+  background: linear-gradient(135deg, var(--deep-jungle) 0%, var(--forest) 60%, var(--tropical) 100%);
 }
 
 /* ─── URGENCY BANNER ─── */
 .urgency-banner {
-  background: #e76f51;
+  background: var(--sunset);
   color: var(--white);
   text-align: center;
   padding: 12px 24px;
@@ -970,7 +970,7 @@ textarea.form-input { height: 120px; resize: vertical; }
 
 .page-hero.rooms { background: linear-gradient(135deg, var(--forest) 0%, var(--deep-jungle) 100%); }
 .page-hero.experiences { background: linear-gradient(135deg, var(--caribbean) 0%, var(--deep-jungle) 100%); }
-.page-hero.restaurant { background: linear-gradient(135deg, var(--deep-jungle) 0%, #264653 100%); }
+.page-hero.restaurant { background: linear-gradient(135deg, var(--deep-jungle) 0%, var(--forest) 100%); }
 .page-hero.about { background: linear-gradient(135deg, var(--tropical) 0%, var(--deep-jungle) 100%); }
 .page-hero.contact { background: linear-gradient(135deg, var(--forest) 0%, var(--caribbean) 100%); }
 .page-hero.gallery { background: linear-gradient(135deg, var(--deep-jungle) 0%, var(--forest) 50%, var(--caribbean) 100%); }
@@ -1155,7 +1155,7 @@ html { scroll-behavior: smooth; }
             <span>📷 Bohío</span><div class="cross"></div>
           </div>
           <div class="card-body">
-            <div style="font-size:10px;font-weight:600;color:#8B5E3C;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Cabaña Indígena</div>
+            <div style="font-size:10px;font-weight:600;color:var(--tropical);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Cabaña Indígena</div>
             <h3 style="font-size:17px;">Bohío</h3>
             <p style="font-size:12px;">Cabaña estilo indígena con cama doble, baño privado y vista al mar.</p>
           </div>
@@ -1176,7 +1176,7 @@ html { scroll-behavior: smooth; }
             <span>📷 Only Girls</span><div class="cross"></div>
           </div>
           <div class="card-body">
-            <div style="font-size:10px;font-weight:600;color:#C77DBA;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Dorm Femenino</div>
+            <div style="font-size:10px;font-weight:600;color:var(--sunset);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Dorm Femenino</div>
             <h3 style="font-size:17px;">Only Girls</h3>
             <p style="font-size:12px;">Dormitorio solo mujeres. 6 camas con vista espectacular.</p>
             <div class="card-price" style="font-size:15px;">Desde $22 USD <span>/ noche</span></div>
@@ -1438,7 +1438,7 @@ html { scroll-behavior: smooth; }
           <span>📷 Galería — BOHIO<br>Cabaña estilo indígena · 2 personas<br>(slider fotos)</span><div class="cross"></div>
         </div>
         <div class="card-body">
-          <div style="display:inline-block;background:#8B5E3C;color:white;font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">CABAÑA INDÍGENA · 2 PERS</div>
+          <div style="display:inline-block;background:var(--tropical);color:white;font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">CABAÑA INDÍGENA · 2 PERS</div>
           <h3>Bohío</h3>
           <p>Cabaña estilo indígena para dos personas, con cama doble, baño privado y vistas increíbles al mar y a la selva. Un refugio íntimo y natural para desconectar y disfrutar.</p>
           <ul class="feature-list" style="margin-bottom:16px;">
@@ -1462,7 +1462,7 @@ html { scroll-behavior: smooth; }
             <span>📷 Galería — JUNGLA<br>Cabaña estilo indígena · 3 personas<br>(slider fotos)</span><div class="cross"></div>
           </div>
           <div class="card-body">
-            <div style="display:inline-block;background:#8B5E3C;color:white;font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">CABAÑA INDÍGENA · 3 PERS</div>
+            <div style="display:inline-block;background:var(--tropical);color:white;font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">CABAÑA INDÍGENA · 3 PERS</div>
             <h3>Jungla</h3>
             <p>Cabaña estilo indígena con vistas al mar y a la selva, ideal para 3 personas. Cuenta con una cama doble y una cama sencilla, baño privado, lencería, toallas y desayuno incluido. Perfecta para quienes buscan confort y conexión con la naturaleza.</p>
             <ul class="feature-list" style="margin-bottom:16px;">
@@ -1499,7 +1499,7 @@ html { scroll-behavior: smooth; }
           <span>📷 Galería — PARCHE ARRIBA<br>Dorm compartido · 6 camas<br>(slider fotos)</span><div class="cross"></div>
         </div>
         <div class="card-body">
-          <div style="display:inline-block;background:var(--sunset);color:var(--dark);font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM COMPARTIDO · 6 CAMAS</div>
+          <div style="display:inline-block;background:var(--sunset);color:var(--white);font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM COMPARTIDO · 6 CAMAS</div>
           <h3>Parche Arriba</h3>
           <p>Habitación compartida de 6 camas con dos baños y dos duchas compartidas. Cuenta con una espectacular vista hacia el mar y la montaña, e incluye desayuno. Ideal para quienes aman ver el amanecer.</p>
           <ul class="feature-list" style="margin-bottom:16px;">
@@ -1521,7 +1521,7 @@ html { scroll-behavior: smooth; }
           <span>📷 Galería — PARCHE ABAJO<br>Dorm compartido · 4 camas<br>(slider fotos)</span><div class="cross"></div>
         </div>
         <div class="card-body">
-          <div style="display:inline-block;background:var(--sunset);color:var(--dark);font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM COMPARTIDO · 4 CAMAS</div>
+          <div style="display:inline-block;background:var(--sunset);color:var(--white);font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM COMPARTIDO · 4 CAMAS</div>
           <h3>Parche Abajo</h3>
           <p>Habitación compartida de 4 camas con dos baños y dos duchas compartidas. Cuenta con una espectacular vista hacia el mar y la montaña, e incluye desayuno. Ideal para quienes aman ver el amanecer.</p>
           <ul class="feature-list" style="margin-bottom:16px;">
@@ -1543,7 +1543,7 @@ html { scroll-behavior: smooth; }
           <span>📷 Galería — ARRECIFE<br>Dorm compartido · 13 camas<br>(slider fotos)</span><div class="cross"></div>
         </div>
         <div class="card-body">
-          <div style="display:inline-block;background:var(--sunset);color:var(--dark);font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM COMPARTIDO · 13 CAMAS</div>
+          <div style="display:inline-block;background:var(--sunset);color:var(--white);font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM COMPARTIDO · 13 CAMAS</div>
           <h3>Arrecife</h3>
           <p>¡Bienvenidos al refugio en lo alto de la montaña! Este dormitorio compartido tiene capacidad para 13 personas. Cuenta con baños y duchas compartidas e incluye desayuno. ¡Ofrece un espacio acogedor donde los aventureros pueden compartir!</p>
           <ul class="feature-list" style="margin-bottom:16px;">
@@ -1566,7 +1566,7 @@ html { scroll-behavior: smooth; }
           <span>📷 Galería — ONLY GIRLS<br>Dorm femenino · 6 camas<br>(slider fotos)</span><div class="cross"></div>
         </div>
         <div class="card-body">
-          <div style="display:inline-block;background:#C77DBA;color:white;font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM FEMENINO · 6 CAMAS</div>
+          <div style="display:inline-block;background:var(--sunset);color:white;font-size:11px;padding:3px 10px;border-radius:12px;margin-bottom:8px;font-weight:600;">DORM FEMENINO · 6 CAMAS</div>
           <h3>Only Girls · Solo Mujeres</h3>
           <p>Dormitorio de mujeres compartido de 6 camas con dos baños y dos duchas compartidas mixtas. Cuenta con una espectacular vista hacia el mar y la montaña. Ideal para aquellas chicas que buscan un lugar con mayor privacidad.</p>
           <ul class="feature-list" style="margin-bottom:16px;">
@@ -2087,7 +2087,7 @@ html { scroll-behavior: smooth; }
 <!-- LP2: RESTAURANTE MIRADOR -->
 <!-- ══════════════════════════════════════════ -->
 <div class="page" id="page-lp-oferta">
-  <div class="lp-hero oferta" style="background: linear-gradient(135deg, var(--deep-jungle) 0%, #264653 50%, var(--caribbean) 100%);">
+  <div class="lp-hero oferta" style="background: linear-gradient(135deg, var(--deep-jungle) 0%, var(--forest) 50%, var(--caribbean) 100%);">
     <div class="hero-label">LANDING PAGE · RESTAURANTE MIRADOR</div>
     <div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;justify-content:center;">
       <span class="info-chip">🌱 95% Farm-to-Table</span>
